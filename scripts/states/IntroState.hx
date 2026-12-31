@@ -101,6 +101,6 @@ FlxTimer.wait(0.4, () -> {
 
     FlxTimer.wait(2, () -> Tween.tween(camGame, {alpha: 0, scroll: {y: FlxG.height}}, 1.5, {
         ease: FlxEase.circIn,
-        onComplete: _ -> CoolUtil.switchState('TitleState', true, true)
+        onComplete: _ -> CoolUtil.switchState('TitleState', true)
     }));
 });
