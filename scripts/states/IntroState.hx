@@ -35,7 +35,7 @@ function postUpdate(elapsed:Float)
         if (build.x > FlxG.width)
             build.x = -build.width;
 
-final text:FlxText = add(new FlxText(0, 180, FlxG.width, 'Supported by:', 60));
+final text:FlxText = add(new FlxText(0, 180, FlxG.width, 'Created by:', 60));
 text.font = Paths.font('jersey15.ttf');
 text.scrollFactor.y = 0.75;
 text.antialiasing = false;
